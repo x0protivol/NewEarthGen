@@ -12,7 +12,7 @@ const BeltCoin = () => {
           <h2 className="heading-text">Introduction</h2>
         </header>
         <p className="p-text">
-          BeltCoin is a revolutionary Web3 startup with a vision to restore and preserve the Earth's ecosystem while fostering biodiversity. The core focus is on safeguarding keystone species within aquatic environments. By employing cutting-edge hardware and leveraging cryptocurrency.
+          BeltCoin is a revolutionary Web3 startup with a vision to restore and preserve the Earth&apos;s ecosystem while fostering biodiversity. The core focus is on safeguarding keystone species within aquatic environments. By employing cutting-edge hardware and leveraging cryptocurrency.
         </p>
       </section>
 
